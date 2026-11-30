@@ -2,6 +2,8 @@
 
 **Informatics Fresh Graduate | Python, Data & AI | Bangkit Academy Graduate**
 
+[Visit my portfolio](https://galangrakha.vercel.app/)
+
 ## About Me
 
 I'm an Informatics graduate from Universitas Pembangunan Nasional "Veteran" Yogyakarta and a 2024 graduate of the Bangkit Academy Machine Learning cohort. Through coursework and team projects, I've worked on data processing, model development and evaluation, and coordination across technical teams.
