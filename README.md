@@ -36,7 +36,7 @@ An Indonesian-language assistant for thesis and final-project guides. It indexes
 
 A coursework project that uses Python and Streamlit to explore bike rentals by hour, season, and weather using the UCI Bike Sharing Dataset.
 
-[View the notebook and dashboard](https://github.com/AutoReXz/Analisis-data-dengan-python)
+[Open the live dashboard](https://bike-sharing-dataset-galang-rakha.streamlit.app/) · [View the notebook and dashboard](https://github.com/AutoReXz/Analisis-data-dengan-python)
 
 ## Selected Certifications
 
