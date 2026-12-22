@@ -25,7 +25,7 @@ I build Python applications that use retrieval and structured model outputs. My 
 
 An independent portfolio prototype for Indonesian-language parts inquiries, maintenance guidance, and order request ticketing. It combines BM25, deterministic catalog lookups, validated LLM routing, context tracking, and safety checks. The application also runs offline on synthetic data.
 
-Built with Python, Streamlit, Gemini, Ollama, Pydantic, RapidFuzz, and pytest. Project repository access is pending publication review.
+Built with Python, Streamlit, Gemini, Ollama, Pydantic, RapidFuzz, and pytest.
 
 ### HOPTIMA — Property Recommendation System
 
@@ -33,7 +33,7 @@ A Bangkit Academy 2024 capstone that helps users find properties in Yogyakarta b
 
 The Machine Learning repository includes the training and evaluation notebook, saved models, and a Streamlit chatbot for exploring the Yogyakarta property catalog.
 
-[Explore the Machine Learning repository](https://github.com/AutoReXz/Rekomendasi-Properti-JogjaV2) · [Watch the capstone demo](https://youtu.be/ZExdRTqDkRc)
+[Explore the Machine Learning repository](https://github.com/AutoReXz/Rekomendasi-Properti-JogjaV2) · [Try the live Streamlit demo](https://rekomendasi-properti-jogjav2.streamlit.app/)
 
 ### TA Guide AI — PDF Question Answering
 
