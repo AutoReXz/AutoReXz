@@ -1,6 +1,6 @@
 # Galang Rakha Ahnanta
 
-**Informatics Fresh Graduate | Python, Data & AI | Bangkit Academy Graduate**
+**AI Engineering | Generative AI and LLM Applications | Python and Machine Learning**
 
 [Visit my portfolio](https://galangrakha.vercel.app/)
 
@@ -8,17 +8,24 @@
 
 I'm an Informatics graduate from Universitas Pembangunan Nasional "Veteran" Yogyakarta and a 2024 graduate of the Bangkit Academy Machine Learning cohort. Through coursework and team projects, I've worked on data processing, model development and evaluation, and coordination across technical teams.
 
-I'm interested in data analytics, artificial intelligence, data engineering, and other technology roles, including IT and project support. I'm open to internships and entry-level opportunities.
+I build Python applications that use retrieval and structured model outputs. My projects include an Indonesian-language spare parts assistant with lexical search, offline fallback, and automated evaluation, and a PDF question-answering tool for thesis guides. I'm open to internships and entry-level roles in AI, machine learning, and related data and software work.
 
 ## Technical Skills
 
-- **Programming & database** — Python in projects. SQL fundamentals from coursework and practice.
+- **LLM applications** — Intent routing with structured outputs, retrieval grounding, BM25 and fuzzy matching, rule-based fallback, and response validation. Hands-on work with Gemini and Ollama integrations.
+- **Python development & evaluation** — Streamlit interfaces, Pydantic validation, pytest regression tests, and workbook-based scenario evaluation. SQL fundamentals from coursework and practice.
 - **Data & machine learning** — Data processing, preprocessing and analysis, TensorFlow, recommendation systems, and model development and evaluation in academic and capstone projects.
 - **Development tools** — Git and GitHub for version control and collaboration.
-- **Additional knowledge** — Generative AI, natural language processing, and cloud computing fundamentals through coursework and certifications.
+- **Additional knowledge** — Natural language processing and cloud computing fundamentals through coursework and certifications.
 - **Professional skills** — Technical documentation, cross-functional collaboration, and project coordination through academic and team projects.
 
 ## Featured Projects
+
+### SpareParts AI — Intelligent Customer Support Assistant
+
+An independent portfolio prototype for Indonesian-language parts inquiries, maintenance guidance, and order request ticketing. It combines BM25, deterministic catalog lookups, validated LLM routing, context tracking, and safety checks. The application also runs offline on synthetic data.
+
+Built with Python, Streamlit, Gemini, Ollama, Pydantic, RapidFuzz, and pytest. Project repository access is pending publication review.
 
 ### HOPTIMA — Property Recommendation System
 
