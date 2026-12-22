@@ -31,7 +31,9 @@ Built with Python, Streamlit, Gemini, Ollama, Pydantic, RapidFuzz, and pytest. P
 
 A Bangkit Academy 2024 capstone that helps users find properties in Yogyakarta based on their preferences. As part of the seven-member team, I contributed to property data preparation, exploratory analysis, recommendation model development and evaluation, and supported integration with the cloud and mobile tracks.
 
-[Read the case study](https://github.com/AutoReXz/hoptima-property-recommendation) · [Watch the capstone demo](https://youtu.be/ZExdRTqDkRc)
+The Machine Learning repository includes the training and evaluation notebook, saved models, and a Streamlit chatbot for exploring the Yogyakarta property catalog.
+
+[Explore the Machine Learning repository](https://github.com/AutoReXz/Rekomendasi-Properti-JogjaV2) · [Watch the capstone demo](https://youtu.be/ZExdRTqDkRc)
 
 ### TA Guide AI — PDF Question Answering
 
